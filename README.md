@@ -2,7 +2,7 @@
 
 # CommsUI (beta)
 
-**Mission windows that work alongside the DCS radio menu.** By MK84, for DCS World.
+**Clear, clickable windows for the DCS radio, tasking and cargo menus. Works with mouse, keyboard, HOTAS, TrackIR and VR.** By MK84, for DCS World.
 
 CommsUI shows the radio menu, ground crew, F10 items, tasking and cargo in clear windows. Use the mouse, the keyboard, or buttons on your stick and throttle. With TrackIR you can also use wheels, and choose by looking.
 
