@@ -36,7 +36,13 @@ To update, do the same again. Servers have their own steps in the README of thei
 | LCtrl + LShift + LAlt + V | Tasking | missions that use CommsUI |
 | LCtrl + LShift + LAlt + C | Cargo, in place of CTLD | missions that use CommsUI |
 
-Inside a window, use F1 to F12 as in the DCS radio menu. Change any key in Options, Controls, "CommsUI". If a server makes your comms key open CommsUI, press it twice for DCS's own menu.
+Inside a window, use whichever you like:
+
+- **F1 to F12**, as in the DCS radio menu
+- **the mouse**
+- **your own DCS keys for Next, Previous, Select and Return.** If you already use them for the radio menu, on the keyboard or your HOTAS, they work here too. They have no keys until you set them, in Options, Controls, "Command menu".
+
+Change the keys that open the windows in Options, Controls, "CommsUI". If a server makes your comms key open CommsUI, press it twice for DCS's own menu.
 
 ![The Tasking window](docs/pictures/task.png)
 
