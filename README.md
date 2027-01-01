@@ -2,9 +2,9 @@
 
 # CommsUI (beta)
 
-**Clear, clickable windows for the DCS radio, tasking and cargo menus. Works with mouse, keyboard, HOTAS, TrackIR and VR.** By MK84, for DCS World.
+**Clear, clickable windows for the DCS radio, tasking and cargo menus.** Works with mouse, keyboard, HOTAS, TrackIR and VR. By MK84, for DCS World.
 
-CommsUI shows the radio menu, ground crew, F10 items, tasking and cargo in clear windows. Use the mouse, the keyboard, or buttons on your stick and throttle. With TrackIR you can also use wheels, and choose by looking.
+Talk to ATC, call the ground crew, join tasks and load cargo without digging through nested menus. Each window can be a list or, for most of them, a wheel where you choose by looking. DCS's own radio menu stays available.
 
 **[Download the latest release](https://github.com/I-MK84-I/CommsUI/releases)**
 
@@ -36,9 +36,13 @@ To update, do the same again. Servers have their own steps in the README of thei
 | LCtrl + LShift + LAlt + V | Tasking | missions that use CommsUI |
 | LCtrl + LShift + LAlt + C | Cargo, in place of CTLD | missions that use CommsUI |
 
-Inside a window, use F1 to F12 as in the DCS radio menu. Change any key in Options, Controls, "CommsUI". DCS's own radio menu stays available. If a server makes your comms key open CommsUI, press it twice for DCS's own menu.
+Inside a window, use F1 to F12 as in the DCS radio menu. Change any key in Options, Controls, "CommsUI". If a server makes your comms key open CommsUI, press it twice for DCS's own menu.
 
 ![The Tasking window](docs/pictures/task.png)
+
+## In VR
+
+The windows and wheels can be used in VR. They stay in front of your seat and do not follow your head, because that is where DCS draws its flat windows. VR has had less testing than a monitor so far, so reports are very welcome.
 
 ## For mission makers
 
